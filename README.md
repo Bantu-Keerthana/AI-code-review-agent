@@ -1,8 +1,8 @@
-# 🤖 AI Code Review Agent
+#  AI Code Review Agent
 
 An intelligent GitHub Actions bot that automatically reviews pull requests using **Gemini 2.5 Flash** and a **LangGraph** multi-stage pipeline. It analyzes code diffs across four categories — security, performance, reliability, and style — and posts structured review comments directly on your PRs.
 
-## ✨ Features
+##  Features
 
 - **Automated PR reviews** — triggers on every pull request (open, sync, ready)
 - **Multi-stage analysis** — four parallel analyzer nodes powered by LangGraph
@@ -11,13 +11,13 @@ An intelligent GitHub Actions bot that automatically reviews pull requests using
 - **Structured reports** — Markdown-formatted review with summary table and detailed findings
 - **Free to run** — uses Gemini free tier + GitHub Actions (free for public repos)
 
-## 🏗️ Architecture
+##  Architecture
 
 <p align="center">
   <img src="docs/architecture.svg" alt="Architecture diagram" width="680"/>
 </p>
 
-## 🚀 Quick Setup
+##  Quick Setup
 
 ### 1. Fork or clone this repo
 
@@ -44,7 +44,7 @@ In your GitHub repo, go to **Settings → Secrets and variables → Actions** an
 
 Open any PR on your repo and the bot will automatically analyze the code and post a review comment.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ai-code-review-agent/
@@ -69,7 +69,7 @@ ai-code-review-agent/
 └── README.md
 ```
 
-## 📊 Benchmarking
+##  Benchmarking
 
 Run the benchmark suite to compare model performance on the sample files:
 
@@ -82,7 +82,7 @@ The benchmark scores each model on recall (what percentage of known issues it fo
 
 You can add more models by editing the `models` list in `benchmark.py`.
 
-## 🔍 Risk Classification Rubric
+##  Risk Classification Rubric
 
 | Level | Emoji | Criteria |
 |-------|-------|----------|
@@ -92,7 +92,7 @@ You can add more models by editing the `models` list in `benchmark.py`.
 | LOW | 🔵 | Code smell, minor style issue, missing documentation |
 | INFO | ℹ️ | Suggestion, best practice, minor improvement |
 
-## 🧪 Testing with Demo PRs
+##  Testing with Demo PRs
 
 The `sample-bad-code/` directory contains intentionally vulnerable and poorly written code. Create branches from these files and open PRs to see the bot in action:
 
@@ -103,7 +103,7 @@ git push origin test/bad-security
 # Open a PR → watch the bot review it
 ```
 
-## 🛠️ Local Development
+##  Local Development
 
 ```bash
 python -m venv venv
@@ -128,6 +128,4 @@ python -m src.main
 - **[GitHub REST API](https://docs.github.com/en/rest)** — fetches diffs, posts comments
 - **Python 3.11** — core language
 
-## 📝 License
 
-MIT
